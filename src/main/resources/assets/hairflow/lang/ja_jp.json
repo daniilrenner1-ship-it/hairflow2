@@ -1,0 +1,10 @@
+{
+  "key.category.hairflow.main": "Hair Flow",
+  "hairflow.key.open": "ヘアエディターを開く",
+  "hairflow.title": "ヘアエディター",
+  "hairflow.button.add_strand": "毛束を追加",
+  "hairflow.button.save": "プリセットを保存",
+  "hairflow.button.close": "閉じる",
+  "hairflow.status.saved": "保存しました",
+  "hairflow.status.error": "保存に失敗しました"
+}

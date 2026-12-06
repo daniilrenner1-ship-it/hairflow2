@@ -1,0 +1,10 @@
+{
+  "key.category.hairflow.main": "Hair Flow",
+  "hairflow.key.open": "Abrir editor de pelo",
+  "hairflow.title": "Editor de pelo",
+  "hairflow.button.add_strand": "Añadir mechón",
+  "hairflow.button.save": "Guardar preajuste",
+  "hairflow.button.close": "Cerrar",
+  "hairflow.status.saved": "Guardado",
+  "hairflow.status.error": "No se pudo guardar"
+}

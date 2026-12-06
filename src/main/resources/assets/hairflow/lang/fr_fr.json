@@ -1,0 +1,10 @@
+{
+  "key.category.hairflow.main": "Hair Flow",
+  "hairflow.key.open": "Ouvrir l'éditeur de cheveux",
+  "hairflow.title": "Éditeur de cheveux",
+  "hairflow.button.add_strand": "Ajouter une mèche",
+  "hairflow.button.save": "Enregistrer le préréglage",
+  "hairflow.button.close": "Fermer",
+  "hairflow.status.saved": "Enregistré",
+  "hairflow.status.error": "Échec de l'enregistrement"
+}

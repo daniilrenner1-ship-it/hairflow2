@@ -1,0 +1,10 @@
+{
+  "key.category.hairflow.main": "Hair Flow",
+  "hairflow.key.open": "Открыть редактор волос",
+  "hairflow.title": "Редактор волос",
+  "hairflow.button.add_strand": "Добавить прядь",
+  "hairflow.button.save": "Сохранить пресет",
+  "hairflow.button.close": "Закрыть",
+  "hairflow.status.saved": "Сохранено",
+  "hairflow.status.error": "Не удалось сохранить"
+}

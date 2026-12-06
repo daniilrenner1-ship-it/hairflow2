@@ -1,0 +1,10 @@
+{
+  "key.category.hairflow.main": "Hair Flow",
+  "hairflow.key.open": "Haareditor öffnen",
+  "hairflow.title": "Haareditor",
+  "hairflow.button.add_strand": "Strähne hinzufügen",
+  "hairflow.button.save": "Voreinstellung speichern",
+  "hairflow.button.close": "Schließen",
+  "hairflow.status.saved": "Gespeichert",
+  "hairflow.status.error": "Speichern fehlgeschlagen"
+}

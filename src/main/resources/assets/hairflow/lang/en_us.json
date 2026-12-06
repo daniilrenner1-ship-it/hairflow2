@@ -1,0 +1,10 @@
+{
+  "key.category.hairflow.main": "Hair Flow",
+  "hairflow.key.open": "Open hair editor",
+  "hairflow.title": "Hair Editor",
+  "hairflow.button.add_strand": "Add strand",
+  "hairflow.button.save": "Save preset",
+  "hairflow.button.close": "Close",
+  "hairflow.status.saved": "Saved",
+  "hairflow.status.error": "Could not save"
+}

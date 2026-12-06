@@ -1,0 +1,10 @@
+{
+  "key.category.hairflow.main": "Hair Flow",
+  "hairflow.key.open": "打开头发编辑器",
+  "hairflow.title": "头发编辑器",
+  "hairflow.button.add_strand": "添加发束",
+  "hairflow.button.save": "保存预设",
+  "hairflow.button.close": "关闭",
+  "hairflow.status.saved": "已保存",
+  "hairflow.status.error": "保存失败"
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "hairflow",
+  "version": "${version}",
+  "name": "Hair Flow",
+  "description": "Hair physics for player skins with a simple visual editor.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.hairflow.HairFlowClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": { "punchy_moves": "*" }
+}

@@ -1,0 +1,10 @@
+{
+  "key.category.hairflow.main": "Hair Flow",
+  "hairflow.key.open": "Abrir editor de cabelo",
+  "hairflow.title": "Editor de cabelo",
+  "hairflow.button.add_strand": "Adicionar mecha",
+  "hairflow.button.save": "Salvar predefinição",
+  "hairflow.button.close": "Fechar",
+  "hairflow.status.saved": "Salvo",
+  "hairflow.status.error": "Não foi possível salvar"
+}
