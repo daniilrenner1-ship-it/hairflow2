@@ -14,8 +14,18 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: current
+      - name: Add Mojang repository
+        run: |
+          cat > mojang-init.gradle <<'EOF2'
+          allprojects {
+              repositories {
+                  mavenCentral()
+                  maven { url = 'https://libraries.minecraft.net/' }
+              }
+          }
+          EOF2
       - name: Build
-        run: gradle build --stacktrace
+        run: gradle --init-script mojang-init.gradle build --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: hairflow-jar
